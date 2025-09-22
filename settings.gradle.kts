@@ -39,5 +39,5 @@ plugins {
 }
 
 include(":composeApp")
-//includeBuild("../KotlinLibs")
+includeBuild("../KotlinLibs")
 
