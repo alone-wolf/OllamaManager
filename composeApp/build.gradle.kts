@@ -93,9 +93,9 @@ compose.desktop {
 composeCompiler {
     featureFlags.add(ComposeFeatureFlag.OptimizeNonSkippingGroups)
 }
-tasks.withType<ComposeHotRun>().configureEach {
-    mainClass.set("MainKt")
-}
+//tasks.withType<ComposeHotRun>().configureEach {
+//    mainClass.set("MainKt")
+//}
 
 room {
     schemaDirectory("$projectDir/schemas")
